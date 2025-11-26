@@ -1,0 +1,45 @@
+# OpenAI Configuration
+openai:
+  # Your OpenAI API key - get one at https://platform.openai.com/api-keys
+  api_key: "your-api-key-here"
+
+  # Model to use for invoice analysis
+  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo
+  model: "gpt-4o-mini"
+
+  # Temperature controls randomness (0.0 = deterministic, 1.0 = creative)
+  temperature: 0.1
+
+  # Maximum tokens for response
+  max_tokens: 2000
+
+  # Request timeout in seconds
+  timeout: 60
+
+# PDF Processing Configuration
+pdf:
+  # DPI for converting PDF pages to images (higher = better quality, higher cost)
+  dpi: 150
+
+  # Maximum file size in MB to process (0 = no limit)
+  max_file_size: 50
+
+  # Image format for OpenAI (jpeg or png)
+  image_format: "jpeg"
+
+  # JPEG quality (1-100, only used if image_format is jpeg)
+  jpeg_quality: 85
+
+# Invoice Matching Configuration
+matching:
+  # Minimum confidence score to consider a match (0.0 - 1.0)
+  min_confidence: 0.7
+
+  # Allow partial matches (e.g., name + company_id without vat_id)
+  allow_partial_match: true
+
+  # Fields required for partial match (at least one must match along with name)
+  # Options: company_id, vat_id, address
+  partial_match_fields:
+    - company_id
+    - vat_id

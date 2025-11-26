@@ -1,0 +1,21 @@
+# Compiled binaries
+bin/
+
+# Database files
+data/
+
+# User data and email storage
+storage/
+
+# Configuration with secrets
+config.yaml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
